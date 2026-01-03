@@ -1,0 +1,802 @@
+[2025-12-27T16:41:04.025+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:41:04.028+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T16:41:04.032+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:04.032+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:41:04.088+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:41:04.390+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:04.390+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:Dag_name
+[2025-12-27T16:41:04.405+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:04.405+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:Dag_name
+[2025-12-27T16:41:04.421+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:04.420+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:Dag_name
+[2025-12-27T16:41:04.422+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:04.422+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T16:41:04.436+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:04.435+0000] {dag.py:3118} INFO - Creating ORM DAG for Dag_name
+[2025-12-27T16:41:04.448+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:04.448+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 16:41:04.066868+00:00, run_after=2025-12-28 16:41:04.066868+00:00
+[2025-12-27T16:41:04.481+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.465 seconds
+[2025-12-27T16:41:34.993+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:41:34.996+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T16:41:35.000+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:35.000+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:41:35.053+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:41:35.201+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:35.201+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T16:41:35.226+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:41:35.226+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 16:41:35.040678+00:00, run_after=2025-12-28 16:41:35.040678+00:00
+[2025-12-27T16:41:35.259+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.277 seconds
+[2025-12-27T16:42:05.792+0000] {processor.py:161} INFO - Started process (PID=192) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:42:05.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T16:42:05.797+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:42:05.797+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:42:05.844+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:42:05.987+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:42:05.986+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T16:42:06.013+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:42:06.013+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 16:42:05.833736+00:00, run_after=2025-12-28 16:42:05.833736+00:00
+[2025-12-27T16:42:06.045+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.266 seconds
+[2025-12-27T16:42:36.549+0000] {processor.py:161} INFO - Started process (PID=202) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:42:36.551+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T16:42:36.555+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:42:36.555+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:42:36.603+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:42:36.736+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:42:36.736+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T16:42:36.767+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:42:36.767+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 16:42:36.593348+00:00, run_after=2025-12-28 16:42:36.593348+00:00
+[2025-12-27T16:42:36.800+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.263 seconds
+[2025-12-27T16:43:07.093+0000] {processor.py:161} INFO - Started process (PID=212) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:43:07.096+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T16:43:07.101+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:43:07.101+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:43:07.154+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:43:07.297+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:43:07.297+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T16:43:07.330+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:43:07.329+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 16:43:07.141208+00:00, run_after=2025-12-28 16:43:07.141208+00:00
+[2025-12-27T16:43:07.360+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.283 seconds
+[2025-12-27T16:43:37.894+0000] {processor.py:161} INFO - Started process (PID=222) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:43:37.897+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T16:43:37.900+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:43:37.899+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:43:37.950+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:43:38.092+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:43:38.091+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T16:43:38.121+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:43:38.121+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 16:43:37.939987+00:00, run_after=2025-12-28 16:43:37.939987+00:00
+[2025-12-27T16:43:38.152+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.268 seconds
+[2025-12-27T16:44:08.687+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:44:08.689+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T16:44:08.693+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:44:08.692+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:44:08.748+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T16:44:08.888+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:44:08.888+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T16:44:08.915+0000] {logging_mixin.py:188} INFO - [2025-12-27T16:44:08.914+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 16:44:08.735575+00:00, run_after=2025-12-28 16:44:08.735575+00:00
+[2025-12-27T16:44:08.944+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.267 seconds
+[2025-12-27T17:01:00.438+0000] {processor.py:161} INFO - Started process (PID=244) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:01:00.441+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:01:00.446+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:01:00.446+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:01:00.482+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:01:00.598+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:01:00.597+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:01:00.616+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:01:00.616+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:01:00.472485+00:00, run_after=2025-12-28 17:01:00.472485+00:00
+[2025-12-27T17:01:00.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.214 seconds
+[2025-12-27T17:01:30.862+0000] {processor.py:161} INFO - Started process (PID=254) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:01:30.864+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:01:30.866+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:01:30.866+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:01:30.891+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:01:30.954+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:01:30.954+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:01:30.966+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:01:30.966+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:01:30.886330+00:00, run_after=2025-12-28 17:01:30.886330+00:00
+[2025-12-27T17:01:30.986+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.129 seconds
+[2025-12-27T17:02:01.123+0000] {processor.py:161} INFO - Started process (PID=264) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:02:01.125+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:02:01.127+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:02:01.127+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:02:01.163+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:02:01.249+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:02:01.249+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:02:01.264+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:02:01.264+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:02:01.150092+00:00, run_after=2025-12-28 17:02:01.150092+00:00
+[2025-12-27T17:02:01.283+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.167 seconds
+[2025-12-27T17:02:31.605+0000] {processor.py:161} INFO - Started process (PID=274) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:02:31.606+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:02:31.610+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:02:31.610+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:02:31.654+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:02:31.813+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:02:31.813+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:02:31.842+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:02:31.842+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:02:31.645530+00:00, run_after=2025-12-28 17:02:31.645530+00:00
+[2025-12-27T17:02:31.872+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.279 seconds
+[2025-12-27T17:03:02.074+0000] {processor.py:161} INFO - Started process (PID=284) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:03:02.080+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:03:02.086+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:03:02.086+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:03:02.129+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:03:02.275+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:03:02.275+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:03:02.304+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:03:02.304+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:03:02.118939+00:00, run_after=2025-12-28 17:03:02.118939+00:00
+[2025-12-27T17:03:02.336+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.276 seconds
+[2025-12-27T17:03:32.792+0000] {processor.py:161} INFO - Started process (PID=294) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:03:32.794+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:03:32.797+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:03:32.796+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:03:32.846+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:03:32.989+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:03:32.988+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:03:33.015+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:03:33.015+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:03:32.833976+00:00, run_after=2025-12-28 17:03:32.833976+00:00
+[2025-12-27T17:03:33.048+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.265 seconds
+[2025-12-27T17:04:03.240+0000] {processor.py:161} INFO - Started process (PID=304) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:04:03.243+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:04:03.247+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:04:03.246+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:04:03.294+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:04:03.442+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:04:03.441+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:04:03.468+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:04:03.468+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:04:03.280799+00:00, run_after=2025-12-28 17:04:03.280799+00:00
+[2025-12-27T17:04:03.504+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.273 seconds
+[2025-12-27T17:04:34.027+0000] {processor.py:161} INFO - Started process (PID=314) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:04:34.030+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:04:34.033+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:04:34.032+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:04:34.099+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:04:34.244+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:04:34.243+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:04:34.270+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:04:34.270+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:04:34.082231+00:00, run_after=2025-12-28 17:04:34.082231+00:00
+[2025-12-27T17:04:34.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.289 seconds
+[2025-12-27T17:05:04.558+0000] {processor.py:161} INFO - Started process (PID=324) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:05:04.560+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:05:04.564+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:05:04.563+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:05:04.615+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:05:04.764+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:05:04.764+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:05:04.795+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:05:04.795+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:05:04.601078+00:00, run_after=2025-12-28 17:05:04.601078+00:00
+[2025-12-27T17:05:04.826+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.278 seconds
+[2025-12-27T17:05:35.243+0000] {processor.py:161} INFO - Started process (PID=334) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:05:35.245+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:05:35.249+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:05:35.249+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:05:35.297+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:05:35.439+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:05:35.439+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:05:35.470+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:05:35.470+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:05:35.283361+00:00, run_after=2025-12-28 17:05:35.283361+00:00
+[2025-12-27T17:05:35.504+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.274 seconds
+[2025-12-27T17:06:05.945+0000] {processor.py:161} INFO - Started process (PID=344) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:06:05.948+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:06:05.951+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:06:05.950+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:06:05.999+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:06:06.164+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:06:06.164+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:06:06.190+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:06:06.190+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:06:05.987570+00:00, run_after=2025-12-28 17:06:05.987570+00:00
+[2025-12-27T17:06:06.220+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.290 seconds
+[2025-12-27T17:06:36.760+0000] {processor.py:161} INFO - Started process (PID=354) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:06:36.762+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:06:36.766+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:06:36.765+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:06:36.808+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:06:36.951+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:06:36.951+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:06:36.975+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:06:36.975+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:06:36.793948+00:00, run_after=2025-12-28 17:06:36.793948+00:00
+[2025-12-27T17:06:37.004+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.254 seconds
+[2025-12-27T17:07:07.284+0000] {processor.py:161} INFO - Started process (PID=364) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:07:07.286+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:07:07.289+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:07:07.288+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:07:07.335+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:07:07.480+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:07:07.480+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:07:07.505+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:07:07.505+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:07:07.324673+00:00, run_after=2025-12-28 17:07:07.324673+00:00
+[2025-12-27T17:07:07.544+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.271 seconds
+[2025-12-27T17:07:38.085+0000] {processor.py:161} INFO - Started process (PID=374) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:07:38.087+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:07:38.090+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:07:38.089+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:07:38.132+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:07:38.273+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:07:38.272+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:07:38.300+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:07:38.300+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:07:38.119538+00:00, run_after=2025-12-28 17:07:38.119538+00:00
+[2025-12-27T17:07:38.333+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.258 seconds
+[2025-12-27T17:08:08.600+0000] {processor.py:161} INFO - Started process (PID=384) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:08:08.602+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:08:08.606+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:08:08.605+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:08:08.664+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:08:08.842+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:08:08.842+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:08:08.869+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:08:08.869+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:08:08.650809+00:00, run_after=2025-12-28 17:08:08.650809+00:00
+[2025-12-27T17:08:08.899+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.309 seconds
+[2025-12-27T17:08:39.466+0000] {processor.py:161} INFO - Started process (PID=394) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:08:39.469+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:08:39.472+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:08:39.472+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:08:39.525+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:08:39.670+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:08:39.669+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:08:39.695+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:08:39.695+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:08:39.514028+00:00, run_after=2025-12-28 17:08:39.514028+00:00
+[2025-12-27T17:08:39.729+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:09:10.190+0000] {processor.py:161} INFO - Started process (PID=404) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:09:10.192+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:09:10.195+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:09:10.195+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:09:10.241+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:09:10.415+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:09:10.414+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:09:10.444+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:09:10.444+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:09:10.227386+00:00, run_after=2025-12-28 17:09:10.227386+00:00
+[2025-12-27T17:09:10.481+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.303 seconds
+[2025-12-27T17:09:40.581+0000] {processor.py:161} INFO - Started process (PID=414) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:09:40.583+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:09:40.587+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:09:40.587+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:09:40.625+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:09:40.779+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:09:40.779+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:09:40.805+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:09:40.804+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:09:40.612955+00:00, run_after=2025-12-28 17:09:40.612955+00:00
+[2025-12-27T17:09:40.836+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.264 seconds
+[2025-12-27T17:10:11.276+0000] {processor.py:161} INFO - Started process (PID=424) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:10:11.278+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:10:11.283+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:10:11.282+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:10:11.328+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:10:11.474+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:10:11.473+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:10:11.503+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:10:11.502+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:10:11.317944+00:00, run_after=2025-12-28 17:10:11.317944+00:00
+[2025-12-27T17:10:11.538+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:10:41.733+0000] {processor.py:161} INFO - Started process (PID=434) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:10:41.735+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:10:41.738+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:10:41.738+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:10:41.787+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:10:41.941+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:10:41.941+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:10:41.970+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:10:41.970+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:10:41.773999+00:00, run_after=2025-12-28 17:10:41.773999+00:00
+[2025-12-27T17:10:42.003+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.279 seconds
+[2025-12-27T17:11:12.704+0000] {processor.py:161} INFO - Started process (PID=444) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:11:12.707+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:11:12.711+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:11:12.711+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:11:12.760+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:11:12.926+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:11:12.926+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:11:12.958+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:11:12.958+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:11:12.748276+00:00, run_after=2025-12-28 17:11:12.748276+00:00
+[2025-12-27T17:11:12.994+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.300 seconds
+[2025-12-27T17:11:43.524+0000] {processor.py:161} INFO - Started process (PID=454) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:11:43.526+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:11:43.529+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:11:43.529+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:11:43.584+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:11:43.721+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:11:43.721+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:11:43.749+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:11:43.748+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:11:43.571739+00:00, run_after=2025-12-28 17:11:43.571739+00:00
+[2025-12-27T17:11:43.783+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.267 seconds
+[2025-12-27T17:12:14.034+0000] {processor.py:161} INFO - Started process (PID=464) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:12:14.036+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:12:14.038+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:12:14.038+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:12:14.080+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:12:14.237+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:12:14.236+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:12:14.262+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:12:14.262+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:12:14.069366+00:00, run_after=2025-12-28 17:12:14.069366+00:00
+[2025-12-27T17:12:14.292+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.267 seconds
+[2025-12-27T17:12:44.720+0000] {processor.py:161} INFO - Started process (PID=474) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:12:44.722+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:12:44.725+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:12:44.724+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:12:44.788+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:12:44.941+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:12:44.940+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:12:44.968+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:12:44.967+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:12:44.769319+00:00, run_after=2025-12-28 17:12:44.769319+00:00
+[2025-12-27T17:12:44.999+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.289 seconds
+[2025-12-27T17:13:15.218+0000] {processor.py:161} INFO - Started process (PID=484) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:13:15.220+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:13:15.223+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:13:15.222+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:13:15.273+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:13:15.414+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:13:15.414+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:13:15.443+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:13:15.443+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:13:15.260082+00:00, run_after=2025-12-28 17:13:15.260082+00:00
+[2025-12-27T17:13:15.477+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.268 seconds
+[2025-12-27T17:13:46.036+0000] {processor.py:161} INFO - Started process (PID=494) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:13:46.038+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:13:46.041+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:13:46.041+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:13:46.083+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:13:46.230+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:13:46.230+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:13:46.258+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:13:46.257+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:13:46.073535+00:00, run_after=2025-12-28 17:13:46.073535+00:00
+[2025-12-27T17:13:46.290+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.263 seconds
+[2025-12-27T17:14:16.835+0000] {processor.py:161} INFO - Started process (PID=504) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:14:16.837+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:14:16.841+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:14:16.840+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:14:16.879+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:14:17.036+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:14:17.035+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:14:17.062+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:14:17.062+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:14:16.868369+00:00, run_after=2025-12-28 17:14:16.868369+00:00
+[2025-12-27T17:14:17.093+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.270 seconds
+[2025-12-27T17:14:47.325+0000] {processor.py:161} INFO - Started process (PID=514) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:14:47.327+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:14:47.330+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:14:47.329+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:14:47.372+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:14:47.513+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:14:47.513+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:14:47.537+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:14:47.537+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:14:47.361595+00:00, run_after=2025-12-28 17:14:47.361595+00:00
+[2025-12-27T17:14:47.566+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.252 seconds
+[2025-12-27T17:15:18.110+0000] {processor.py:161} INFO - Started process (PID=524) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:15:18.112+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:15:18.115+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:15:18.114+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:15:18.170+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:15:18.318+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:15:18.318+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:15:18.342+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:15:18.341+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:15:18.151095+00:00, run_after=2025-12-28 17:15:18.151095+00:00
+[2025-12-27T17:15:18.371+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:15:48.881+0000] {processor.py:161} INFO - Started process (PID=534) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:15:48.883+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:15:48.886+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:15:48.886+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:15:48.936+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:15:49.108+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:15:49.108+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:15:49.141+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:15:49.141+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:15:48.924616+00:00, run_after=2025-12-28 17:15:48.924616+00:00
+[2025-12-27T17:15:49.173+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.301 seconds
+[2025-12-27T17:16:19.870+0000] {processor.py:161} INFO - Started process (PID=544) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:16:19.872+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:16:19.876+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:16:19.875+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:16:19.924+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:16:20.070+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:16:20.070+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:16:20.099+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:16:20.098+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:16:19.914994+00:00, run_after=2025-12-28 17:16:19.914994+00:00
+[2025-12-27T17:16:20.132+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.271 seconds
+[2025-12-27T17:16:50.641+0000] {processor.py:161} INFO - Started process (PID=554) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:16:50.643+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:16:50.646+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:16:50.646+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:16:50.694+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:16:50.836+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:16:50.836+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:16:50.866+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:16:50.865+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:16:50.683095+00:00, run_after=2025-12-28 17:16:50.683095+00:00
+[2025-12-27T17:16:50.895+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.264 seconds
+[2025-12-27T17:17:21.140+0000] {processor.py:161} INFO - Started process (PID=564) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:17:21.143+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:17:21.146+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:17:21.146+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:17:21.196+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:17:21.337+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:17:21.337+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:17:21.362+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:17:21.361+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:17:21.186650+00:00, run_after=2025-12-28 17:17:21.186650+00:00
+[2025-12-27T17:17:21.393+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.262 seconds
+[2025-12-27T17:17:51.929+0000] {processor.py:161} INFO - Started process (PID=574) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:17:51.931+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:17:51.934+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:17:51.933+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:17:51.983+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:17:52.137+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:17:52.136+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:17:52.160+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:17:52.160+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:17:51.973976+00:00, run_after=2025-12-28 17:17:51.973976+00:00
+[2025-12-27T17:17:52.191+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:18:22.425+0000] {processor.py:161} INFO - Started process (PID=584) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:18:22.427+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:18:22.430+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:18:22.429+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:18:22.470+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:18:22.625+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:18:22.624+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:18:22.655+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:18:22.654+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:18:22.460910+00:00, run_after=2025-12-28 17:18:22.460910+00:00
+[2025-12-27T17:18:22.697+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.280 seconds
+[2025-12-27T17:18:53.104+0000] {processor.py:161} INFO - Started process (PID=594) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:18:53.106+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:18:53.109+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:18:53.109+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:18:53.151+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:18:53.304+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:18:53.304+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:18:53.332+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:18:53.332+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:18:53.142077+00:00, run_after=2025-12-28 17:18:53.142077+00:00
+[2025-12-27T17:18:53.365+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.270 seconds
+[2025-12-27T17:19:23.602+0000] {processor.py:161} INFO - Started process (PID=604) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:19:23.604+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:19:23.607+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:19:23.607+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:19:23.648+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:19:23.804+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:19:23.803+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:19:23.835+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:19:23.835+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:19:23.635428+00:00, run_after=2025-12-28 17:19:23.635428+00:00
+[2025-12-27T17:19:23.866+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.274 seconds
+[2025-12-27T17:19:54.383+0000] {processor.py:161} INFO - Started process (PID=614) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:19:54.385+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:19:54.387+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:19:54.387+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:19:54.434+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:19:54.586+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:19:54.585+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:19:54.616+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:19:54.615+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:19:54.423565+00:00, run_after=2025-12-28 17:19:54.423565+00:00
+[2025-12-27T17:19:54.652+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.280 seconds
+[2025-12-27T17:20:24.887+0000] {processor.py:161} INFO - Started process (PID=624) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:20:24.889+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:20:24.893+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:20:24.892+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:20:24.941+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:20:25.098+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:20:25.097+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:20:25.125+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:20:25.125+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:20:24.929582+00:00, run_after=2025-12-28 17:20:24.929582+00:00
+[2025-12-27T17:20:25.155+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.277 seconds
+[2025-12-27T17:20:55.548+0000] {processor.py:161} INFO - Started process (PID=634) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:20:55.550+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:20:55.553+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:20:55.552+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:20:55.588+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:20:55.723+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:20:55.722+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:20:55.746+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:20:55.746+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:20:55.578799+00:00, run_after=2025-12-28 17:20:55.578799+00:00
+[2025-12-27T17:20:55.778+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.239 seconds
+[2025-12-27T17:21:26.442+0000] {processor.py:161} INFO - Started process (PID=644) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:21:26.444+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:21:26.447+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:21:26.447+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:21:26.495+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:21:26.642+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:21:26.641+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:21:26.666+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:21:26.666+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:21:26.482922+00:00, run_after=2025-12-28 17:21:26.482922+00:00
+[2025-12-27T17:21:26.699+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.268 seconds
+[2025-12-27T17:21:56.913+0000] {processor.py:161} INFO - Started process (PID=654) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:21:56.915+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:21:56.918+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:21:56.918+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:21:56.966+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:21:57.126+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:21:57.125+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:21:57.153+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:21:57.153+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:21:56.956435+00:00, run_after=2025-12-28 17:21:56.956435+00:00
+[2025-12-27T17:21:57.192+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.289 seconds
+[2025-12-27T17:22:27.700+0000] {processor.py:161} INFO - Started process (PID=664) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:22:27.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:22:27.706+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:22:27.705+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:22:27.753+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:22:27.906+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:22:27.906+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:22:27.938+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:22:27.938+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:22:27.740774+00:00, run_after=2025-12-28 17:22:27.740774+00:00
+[2025-12-27T17:22:27.972+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.281 seconds
+[2025-12-27T17:22:58.170+0000] {processor.py:161} INFO - Started process (PID=674) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:22:58.172+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:22:58.176+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:22:58.175+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:22:58.220+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:22:58.371+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:22:58.371+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:22:58.401+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:22:58.401+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:22:58.207170+00:00, run_after=2025-12-28 17:22:58.207170+00:00
+[2025-12-27T17:22:58.432+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.270 seconds
+[2025-12-27T17:23:28.947+0000] {processor.py:161} INFO - Started process (PID=684) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:23:28.949+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:23:28.953+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:23:28.953+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:23:29.001+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:23:29.143+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:23:29.142+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:23:29.170+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:23:29.169+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:23:28.986183+00:00, run_after=2025-12-28 17:23:28.986183+00:00
+[2025-12-27T17:23:29.204+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.270 seconds
+[2025-12-27T17:23:59.753+0000] {processor.py:161} INFO - Started process (PID=694) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:23:59.755+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:23:59.760+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:23:59.759+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:23:59.804+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:23:59.969+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:23:59.968+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:23:59.998+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:23:59.998+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:23:59.791721+00:00, run_after=2025-12-28 17:23:59.791721+00:00
+[2025-12-27T17:24:00.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.288 seconds
+[2025-12-27T17:24:30.538+0000] {processor.py:161} INFO - Started process (PID=704) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:24:30.540+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:24:30.544+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:24:30.543+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:24:30.594+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:24:30.750+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:24:30.749+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:24:30.777+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:24:30.776+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:24:30.584481+00:00, run_after=2025-12-28 17:24:30.584481+00:00
+[2025-12-27T17:24:30.811+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.283 seconds
+[2025-12-27T17:25:01.323+0000] {processor.py:161} INFO - Started process (PID=714) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:25:01.325+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:25:01.329+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:25:01.328+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:25:01.379+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:25:01.521+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:25:01.521+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:25:01.550+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:25:01.549+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:25:01.370514+00:00, run_after=2025-12-28 17:25:01.370514+00:00
+[2025-12-27T17:25:01.583+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.270 seconds
+[2025-12-27T17:25:31.808+0000] {processor.py:161} INFO - Started process (PID=724) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:25:31.811+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:25:31.814+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:25:31.813+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:25:31.860+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:25:32.004+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:25:32.003+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:25:32.030+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:25:32.030+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:25:31.851426+00:00, run_after=2025-12-28 17:25:31.851426+00:00
+[2025-12-27T17:25:32.062+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.263 seconds
+[2025-12-27T17:26:02.722+0000] {processor.py:161} INFO - Started process (PID=734) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:26:02.723+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:26:02.726+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:26:02.726+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:26:02.770+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:26:02.932+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:26:02.932+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:26:02.959+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:26:02.959+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:26:02.758889+00:00, run_after=2025-12-28 17:26:02.758889+00:00
+[2025-12-27T17:26:02.989+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.278 seconds
+[2025-12-27T17:26:33.151+0000] {processor.py:161} INFO - Started process (PID=744) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:26:33.153+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:26:33.156+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:26:33.155+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:26:33.200+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:26:33.360+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:26:33.359+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:26:33.387+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:26:33.387+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:26:33.186585+00:00, run_after=2025-12-28 17:26:33.186585+00:00
+[2025-12-27T17:26:33.416+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.275 seconds
+[2025-12-27T17:27:04.145+0000] {processor.py:161} INFO - Started process (PID=754) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:27:04.147+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:27:04.152+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:27:04.151+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:27:04.227+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:27:04.390+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:27:04.389+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:27:04.413+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:27:04.412+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:27:04.214071+00:00, run_after=2025-12-28 17:27:04.214071+00:00
+[2025-12-27T17:27:04.444+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.315 seconds
+[2025-12-27T17:27:35.279+0000] {processor.py:161} INFO - Started process (PID=764) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:27:35.283+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:27:35.289+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:27:35.289+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:27:35.436+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:27:35.590+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:27:35.589+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:27:35.616+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:27:35.615+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:27:35.423713+00:00, run_after=2025-12-28 17:27:35.423713+00:00
+[2025-12-27T17:27:35.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.395 seconds
+[2025-12-27T17:28:06.402+0000] {processor.py:161} INFO - Started process (PID=774) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:28:06.407+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:28:06.414+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:28:06.413+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:28:06.505+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:28:06.664+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:28:06.663+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:28:06.689+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:28:06.689+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:28:06.491925+00:00, run_after=2025-12-28 17:28:06.491925+00:00
+[2025-12-27T17:28:06.725+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.336 seconds
+[2025-12-27T17:28:37.587+0000] {processor.py:161} INFO - Started process (PID=784) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:28:37.590+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:28:37.594+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:28:37.594+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:28:37.737+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:28:37.892+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:28:37.892+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:28:37.921+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:28:37.921+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:28:37.724779+00:00, run_after=2025-12-28 17:28:37.724779+00:00
+[2025-12-27T17:28:37.970+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.399 seconds
+[2025-12-27T17:29:08.560+0000] {processor.py:161} INFO - Started process (PID=794) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:29:08.563+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:29:08.568+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:29:08.567+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:29:08.642+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:29:08.800+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:29:08.799+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:29:08.827+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:29:08.827+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:29:08.620997+00:00, run_after=2025-12-28 17:29:08.620997+00:00
+[2025-12-27T17:29:08.868+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.323 seconds
+[2025-12-27T17:29:39.085+0000] {processor.py:161} INFO - Started process (PID=804) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:29:39.087+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:29:39.091+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:29:39.090+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:29:39.135+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:29:39.300+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:29:39.300+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:29:39.330+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:29:39.330+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:29:39.121317+00:00, run_after=2025-12-28 17:29:39.121317+00:00
+[2025-12-27T17:29:39.366+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.294 seconds
+[2025-12-27T17:30:09.810+0000] {processor.py:161} INFO - Started process (PID=814) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:30:09.812+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:30:09.815+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:30:09.815+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:30:09.851+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:30:09.997+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:30:09.997+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:30:10.021+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:30:10.021+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:30:09.840309+00:00, run_after=2025-12-28 17:30:09.840309+00:00
+[2025-12-27T17:30:10.052+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.252 seconds
+[2025-12-27T17:30:40.578+0000] {processor.py:161} INFO - Started process (PID=824) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:30:40.580+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:30:40.583+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:30:40.583+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:30:40.623+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:30:40.764+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:30:40.764+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:30:40.791+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:30:40.791+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:30:40.610336+00:00, run_after=2025-12-28 17:30:40.610336+00:00
+[2025-12-27T17:30:40.823+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.255 seconds
+[2025-12-27T17:31:11.246+0000] {processor.py:161} INFO - Started process (PID=834) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:31:11.248+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:31:11.253+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:31:11.252+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:31:11.304+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:31:11.439+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:31:11.439+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:31:11.466+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:31:11.466+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:31:11.290465+00:00, run_after=2025-12-28 17:31:11.290465+00:00
+[2025-12-27T17:31:11.499+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.262 seconds
+[2025-12-27T17:31:42.037+0000] {processor.py:161} INFO - Started process (PID=844) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:31:42.039+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:31:42.042+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:31:42.042+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:31:42.088+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:31:42.232+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:31:42.232+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:31:42.257+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:31:42.256+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:31:42.077707+00:00, run_after=2025-12-28 17:31:42.077707+00:00
+[2025-12-27T17:31:42.286+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.261 seconds
+[2025-12-27T17:32:12.879+0000] {processor.py:161} INFO - Started process (PID=854) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:32:12.881+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:32:12.885+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:32:12.884+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:32:12.940+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:32:13.086+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:32:13.086+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:32:13.117+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:32:13.117+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:32:12.928301+00:00, run_after=2025-12-28 17:32:12.928301+00:00
+[2025-12-27T17:32:13.149+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.281 seconds
+[2025-12-27T17:32:43.358+0000] {processor.py:161} INFO - Started process (PID=864) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:32:43.361+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:32:43.364+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:32:43.364+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:32:43.412+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:32:43.557+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:32:43.557+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:32:43.587+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:32:43.587+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:32:43.400946+00:00, run_after=2025-12-28 17:32:43.400946+00:00
+[2025-12-27T17:32:43.619+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:33:14.127+0000] {processor.py:161} INFO - Started process (PID=874) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:33:14.129+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:33:14.132+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:33:14.131+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:33:14.185+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:33:14.329+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:33:14.329+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:33:14.356+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:33:14.356+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:33:14.173003+00:00, run_after=2025-12-28 17:33:14.173003+00:00
+[2025-12-27T17:33:14.390+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:33:44.912+0000] {processor.py:161} INFO - Started process (PID=884) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:33:44.915+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:33:44.919+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:33:44.919+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:33:44.973+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:33:45.129+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:33:45.129+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:33:45.157+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:33:45.157+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:33:44.961381+00:00, run_after=2025-12-28 17:33:44.961381+00:00
+[2025-12-27T17:33:45.190+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.288 seconds
+[2025-12-27T17:34:15.397+0000] {processor.py:161} INFO - Started process (PID=894) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:34:15.399+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:34:15.402+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:34:15.402+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:34:15.451+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:34:15.600+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:34:15.600+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:34:15.626+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:34:15.626+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:34:15.439253+00:00, run_after=2025-12-28 17:34:15.439253+00:00
+[2025-12-27T17:34:15.656+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.269 seconds
+[2025-12-27T17:34:46.186+0000] {processor.py:161} INFO - Started process (PID=904) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:34:46.189+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:34:46.192+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:34:46.192+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:34:46.244+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:34:46.403+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:34:46.403+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:34:46.432+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:34:46.432+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:34:46.231963+00:00, run_after=2025-12-28 17:34:46.231963+00:00
+[2025-12-27T17:34:46.462+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.285 seconds
+[2025-12-27T17:35:16.709+0000] {processor.py:161} INFO - Started process (PID=914) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:35:16.711+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:35:16.714+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:35:16.714+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:35:16.763+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:35:16.918+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:35:16.918+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:35:16.945+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:35:16.945+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:35:16.749383+00:00, run_after=2025-12-28 17:35:16.749383+00:00
+[2025-12-27T17:35:16.977+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.277 seconds
+[2025-12-27T17:35:47.501+0000] {processor.py:161} INFO - Started process (PID=924) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:35:47.503+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:35:47.508+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:35:47.507+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:35:47.555+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:35:47.697+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:35:47.696+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:35:47.727+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:35:47.726+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:35:47.542295+00:00, run_after=2025-12-28 17:35:47.542295+00:00
+[2025-12-27T17:35:47.757+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.265 seconds
+[2025-12-27T17:36:17.982+0000] {processor.py:161} INFO - Started process (PID=934) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:36:17.984+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:36:17.987+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:36:17.987+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:36:18.033+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:36:18.184+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:36:18.183+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:36:18.207+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:36:18.207+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:36:18.020276+00:00, run_after=2025-12-28 17:36:18.020276+00:00
+[2025-12-27T17:36:18.241+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.270 seconds
+[2025-12-27T17:36:48.801+0000] {processor.py:161} INFO - Started process (PID=944) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:36:48.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:36:48.807+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:36:48.806+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:36:48.860+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:36:49.015+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:36:49.014+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:36:49.045+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:36:49.045+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:36:48.849880+00:00, run_after=2025-12-28 17:36:48.849880+00:00
+[2025-12-27T17:36:49.078+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.287 seconds
+[2025-12-27T17:37:19.299+0000] {processor.py:161} INFO - Started process (PID=954) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:37:19.301+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:37:19.304+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:37:19.304+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:37:19.338+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:37:19.479+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:37:19.479+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:37:19.512+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:37:19.512+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:37:19.328090+00:00, run_after=2025-12-28 17:37:19.328090+00:00
+[2025-12-27T17:37:19.544+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.254 seconds
+[2025-12-27T17:37:50.012+0000] {processor.py:161} INFO - Started process (PID=964) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:37:50.014+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:37:50.018+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:37:50.017+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:37:50.075+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:37:50.245+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:37:50.244+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:37:50.274+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:37:50.273+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:37:50.061207+00:00, run_after=2025-12-28 17:37:50.061207+00:00
+[2025-12-27T17:37:50.306+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.305 seconds
+[2025-12-27T17:38:20.491+0000] {processor.py:161} INFO - Started process (PID=974) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:38:20.493+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:38:20.497+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:38:20.496+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:38:20.548+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:38:20.688+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:38:20.688+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:38:20.714+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:38:20.714+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:38:20.534124+00:00, run_after=2025-12-28 17:38:20.534124+00:00
+[2025-12-27T17:38:20.747+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.265 seconds
+[2025-12-27T17:38:51.276+0000] {processor.py:161} INFO - Started process (PID=984) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:38:51.278+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:38:51.281+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:38:51.280+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:38:51.317+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:38:51.459+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:38:51.459+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:38:51.489+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:38:51.489+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:38:51.305696+00:00, run_after=2025-12-28 17:38:51.305696+00:00
+[2025-12-27T17:38:51.526+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.260 seconds
+[2025-12-27T17:39:22.091+0000] {processor.py:161} INFO - Started process (PID=994) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:39:22.093+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:39:22.096+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:39:22.096+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:39:22.146+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:39:22.302+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:39:22.302+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:39:22.334+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:39:22.334+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:39:22.133615+00:00, run_after=2025-12-28 17:39:22.133615+00:00
+[2025-12-27T17:39:22.365+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.284 seconds
+[2025-12-27T17:39:52.589+0000] {processor.py:161} INFO - Started process (PID=1004) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:39:52.591+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:39:52.595+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:39:52.594+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:39:52.644+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:39:52.792+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:39:52.791+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:39:52.816+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:39:52.816+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:39:52.632011+00:00, run_after=2025-12-28 17:39:52.632011+00:00
+[2025-12-27T17:39:52.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:40:23.291+0000] {processor.py:161} INFO - Started process (PID=1014) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:40:23.293+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:40:23.297+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:40:23.296+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:40:23.342+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:40:23.485+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:40:23.485+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:40:23.514+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:40:23.514+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:40:23.331293+00:00, run_after=2025-12-28 17:40:23.331293+00:00
+[2025-12-27T17:40:23.547+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.267 seconds
+[2025-12-27T17:40:54.088+0000] {processor.py:161} INFO - Started process (PID=1024) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:40:54.090+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:40:54.094+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:40:54.093+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:40:54.140+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:40:54.286+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:40:54.286+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:40:54.311+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:40:54.310+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:40:54.129375+00:00, run_after=2025-12-28 17:40:54.129375+00:00
+[2025-12-27T17:40:54.343+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.266 seconds
+[2025-12-27T17:41:24.784+0000] {processor.py:161} INFO - Started process (PID=1034) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:41:24.786+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:41:24.789+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:41:24.789+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:41:24.841+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:41:24.990+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:41:24.989+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:41:25.015+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:41:25.015+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:41:24.829907+00:00, run_after=2025-12-28 17:41:24.829907+00:00
+[2025-12-27T17:41:25.046+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.271 seconds
+[2025-12-27T17:41:55.561+0000] {processor.py:161} INFO - Started process (PID=1044) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:41:55.563+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:41:55.567+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:41:55.567+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:41:55.608+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:41:55.751+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:41:55.750+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:41:55.776+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:41:55.776+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:41:55.594142+00:00, run_after=2025-12-28 17:41:55.594142+00:00
+[2025-12-27T17:41:55.810+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.260 seconds
+[2025-12-27T17:42:26.044+0000] {processor.py:161} INFO - Started process (PID=1054) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:42:26.046+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:42:26.049+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:42:26.048+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:42:26.096+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:42:26.236+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:42:26.236+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:42:26.265+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:42:26.265+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:42:26.080954+00:00, run_after=2025-12-28 17:42:26.080954+00:00
+[2025-12-27T17:42:26.295+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.261 seconds
+[2025-12-27T17:42:56.809+0000] {processor.py:161} INFO - Started process (PID=1064) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:42:56.811+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:42:56.816+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:42:56.815+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:42:56.869+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:42:57.021+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:42:57.021+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:42:57.047+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:42:57.046+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:42:56.858666+00:00, run_after=2025-12-28 17:42:56.858666+00:00
+[2025-12-27T17:42:57.080+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.281 seconds
+[2025-12-27T17:43:27.625+0000] {processor.py:161} INFO - Started process (PID=1074) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:43:27.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:43:27.630+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:43:27.630+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:43:27.683+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:43:27.834+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:43:27.833+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:43:27.863+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:43:27.862+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:43:27.672548+00:00, run_after=2025-12-28 17:43:27.672548+00:00
+[2025-12-27T17:43:27.897+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.282 seconds
+[2025-12-27T17:43:58.393+0000] {processor.py:161} INFO - Started process (PID=1084) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:43:58.395+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:43:58.398+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:43:58.397+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:43:58.448+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:43:58.593+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:43:58.593+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:43:58.622+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:43:58.622+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:43:58.435549+00:00, run_after=2025-12-28 17:43:58.435549+00:00
+[2025-12-27T17:43:58.654+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:44:29.204+0000] {processor.py:161} INFO - Started process (PID=1094) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:44:29.206+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:44:29.210+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:44:29.209+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:44:29.260+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:44:29.412+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:44:29.412+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:44:29.443+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:44:29.443+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:44:29.247105+00:00, run_after=2025-12-28 17:44:29.247105+00:00
+[2025-12-27T17:44:29.480+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.287 seconds
+[2025-12-27T17:45:00.001+0000] {processor.py:161} INFO - Started process (PID=1104) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:45:00.003+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:45:00.007+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:45:00.006+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:45:00.047+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:45:00.194+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:45:00.193+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:45:00.224+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:45:00.223+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:45:00.037248+00:00, run_after=2025-12-28 17:45:00.037248+00:00
+[2025-12-27T17:45:00.257+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.266 seconds
+[2025-12-27T17:45:30.795+0000] {processor.py:161} INFO - Started process (PID=1114) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:45:30.797+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:45:30.800+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:45:30.800+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:45:30.855+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:45:31.006+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:45:31.005+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:45:31.034+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:45:31.033+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:45:30.843244+00:00, run_after=2025-12-28 17:45:30.843244+00:00
+[2025-12-27T17:45:31.066+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.281 seconds
+[2025-12-27T17:46:01.277+0000] {processor.py:161} INFO - Started process (PID=1124) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:46:01.280+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:46:01.284+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:46:01.284+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:46:01.327+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:46:01.481+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:46:01.480+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:46:01.510+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:46:01.510+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:46:01.314316+00:00, run_after=2025-12-28 17:46:01.314316+00:00
+[2025-12-27T17:46:01.544+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.280 seconds
+[2025-12-27T17:46:32.184+0000] {processor.py:161} INFO - Started process (PID=1134) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:46:32.188+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:46:32.192+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:46:32.191+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:46:32.239+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:46:32.385+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:46:32.385+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:46:32.411+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:46:32.411+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:46:32.227771+00:00, run_after=2025-12-28 17:46:32.227771+00:00
+[2025-12-27T17:46:32.440+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.267 seconds
+[2025-12-27T17:47:02.693+0000] {processor.py:161} INFO - Started process (PID=1144) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:47:02.695+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:47:02.699+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:47:02.698+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:47:02.763+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:47:02.915+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:47:02.915+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:47:02.940+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:47:02.940+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:47:02.747709+00:00, run_after=2025-12-28 17:47:02.747709+00:00
+[2025-12-27T17:47:02.969+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.295 seconds
+[2025-12-27T17:47:33.348+0000] {processor.py:161} INFO - Started process (PID=1154) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:47:33.351+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:47:33.353+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:47:33.353+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:47:33.404+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:47:33.552+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:47:33.552+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:47:33.575+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:47:33.574+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:47:33.393541+00:00, run_after=2025-12-28 17:47:33.393541+00:00
+[2025-12-27T17:47:33.607+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.270 seconds
+[2025-12-27T17:48:03.830+0000] {processor.py:161} INFO - Started process (PID=1164) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:48:03.832+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:48:03.835+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:48:03.834+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:48:03.885+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:48:04.026+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:48:04.025+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:48:04.052+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:48:04.051+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:48:03.874320+00:00, run_after=2025-12-28 17:48:03.874320+00:00
+[2025-12-27T17:48:04.083+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.263 seconds
+[2025-12-27T17:48:34.628+0000] {processor.py:161} INFO - Started process (PID=1174) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:48:34.630+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:48:34.634+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:48:34.634+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:48:34.684+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:48:34.837+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:48:34.837+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:48:34.867+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:48:34.867+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:48:34.671529+00:00, run_after=2025-12-28 17:48:34.671529+00:00
+[2025-12-27T17:48:34.902+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.285 seconds
+[2025-12-27T17:49:05.446+0000] {processor.py:161} INFO - Started process (PID=1184) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:49:05.448+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:49:05.451+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:49:05.451+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:49:05.498+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:49:05.657+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:49:05.657+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:49:05.685+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:49:05.684+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:49:05.489051+00:00, run_after=2025-12-28 17:49:05.489051+00:00
+[2025-12-27T17:49:05.718+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.284 seconds
+[2025-12-27T17:49:35.919+0000] {processor.py:161} INFO - Started process (PID=1194) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:49:35.921+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:49:35.924+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:49:35.924+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:49:35.968+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:49:36.117+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:49:36.117+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:49:36.143+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:49:36.143+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:49:35.957333+00:00, run_after=2025-12-28 17:49:35.957333+00:00
+[2025-12-27T17:49:36.174+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.266 seconds
+[2025-12-27T17:50:06.720+0000] {processor.py:161} INFO - Started process (PID=1204) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:50:06.722+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:50:06.725+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:50:06.725+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:50:06.774+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:50:06.919+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:50:06.919+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:50:06.944+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:50:06.944+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:50:06.762585+00:00, run_after=2025-12-28 17:50:06.762585+00:00
+[2025-12-27T17:50:06.975+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.263 seconds
+[2025-12-27T17:50:37.495+0000] {processor.py:161} INFO - Started process (PID=1214) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:50:37.498+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:50:37.501+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:50:37.501+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:50:37.550+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:50:37.691+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:50:37.690+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:50:37.720+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:50:37.719+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:50:37.539407+00:00, run_after=2025-12-28 17:50:37.539407+00:00
+[2025-12-27T17:50:37.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.266 seconds
+[2025-12-27T17:51:08.353+0000] {processor.py:161} INFO - Started process (PID=1224) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:51:08.355+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:51:08.358+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:51:08.357+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:51:08.401+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:51:08.541+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:51:08.541+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:51:08.568+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:51:08.568+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:51:08.389485+00:00, run_after=2025-12-28 17:51:08.389485+00:00
+[2025-12-27T17:51:08.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.260 seconds
+[2025-12-27T17:51:39.135+0000] {processor.py:161} INFO - Started process (PID=1234) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:51:39.136+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:51:39.140+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:51:39.139+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:51:39.182+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:51:39.324+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:51:39.323+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:51:39.350+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:51:39.350+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:51:39.171560+00:00, run_after=2025-12-28 17:51:39.171560+00:00
+[2025-12-27T17:51:39.381+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.258 seconds
+[2025-12-27T17:52:09.645+0000] {processor.py:161} INFO - Started process (PID=1244) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:52:09.648+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:52:09.652+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:52:09.652+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:52:09.704+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:52:09.870+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:52:09.870+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:52:09.904+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:52:09.904+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:52:09.693174+00:00, run_after=2025-12-28 17:52:09.693174+00:00
+[2025-12-27T17:52:09.936+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.302 seconds
+[2025-12-27T17:52:40.464+0000] {processor.py:161} INFO - Started process (PID=1254) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:52:40.466+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:52:40.469+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:52:40.469+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:52:40.520+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:52:40.665+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:52:40.665+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:52:40.691+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:52:40.691+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:52:40.506030+00:00, run_after=2025-12-28 17:52:40.506030+00:00
+[2025-12-27T17:52:40.726+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.272 seconds
+[2025-12-27T17:53:11.222+0000] {processor.py:161} INFO - Started process (PID=1264) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:53:11.224+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:53:11.227+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:53:11.227+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:53:11.280+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:53:11.431+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:53:11.431+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:53:11.461+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:53:11.460+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:53:11.267187+00:00, run_after=2025-12-28 17:53:11.267187+00:00
+[2025-12-27T17:53:11.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.285 seconds
+[2025-12-27T17:53:41.994+0000] {processor.py:161} INFO - Started process (PID=1274) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:53:41.997+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:53:42.002+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:53:42.002+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:53:42.057+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:53:42.315+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:53:42.315+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:53:42.354+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:53:42.354+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:53:42.043748+00:00, run_after=2025-12-28 17:53:42.043748+00:00
+[2025-12-27T17:53:42.402+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.429 seconds
+[2025-12-27T17:54:12.908+0000] {processor.py:161} INFO - Started process (PID=1284) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:54:12.910+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:54:12.915+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:54:12.914+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:54:12.960+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:54:13.111+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:54:13.110+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:54:13.140+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:54:13.139+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:54:12.947939+00:00, run_after=2025-12-28 17:54:12.947939+00:00
+[2025-12-27T17:54:13.171+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.273 seconds
+[2025-12-27T17:54:43.644+0000] {processor.py:161} INFO - Started process (PID=1294) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:54:43.647+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:54:43.651+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:54:43.651+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:54:43.697+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:54:43.846+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:54:43.846+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:54:43.873+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:54:43.873+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:54:43.684809+00:00, run_after=2025-12-28 17:54:43.684809+00:00
+[2025-12-27T17:54:43.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.274 seconds
+[2025-12-27T17:55:14.095+0000] {processor.py:161} INFO - Started process (PID=1304) to work on /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:55:14.097+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/excercise-01.py for tasks to queue
+[2025-12-27T17:55:14.101+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:55:14.100+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:55:14.154+0000] {processor.py:840} INFO - DAG(s) 'Dag_name' retrieved from /opt/airflow/dags/excercise-01.py
+[2025-12-27T17:55:14.307+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:55:14.307+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-12-27T17:55:14.333+0000] {logging_mixin.py:188} INFO - [2025-12-27T17:55:14.333+0000] {dag.py:3954} INFO - Setting next_dagrun for Dag_name to 2025-12-27 17:55:14.141905+00:00, run_after=2025-12-28 17:55:14.141905+00:00
+[2025-12-27T17:55:14.364+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/excercise-01.py took 0.277 seconds
